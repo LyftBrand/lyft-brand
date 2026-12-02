@@ -21,7 +21,10 @@
         "M",
         "G"
       ],
-      "fotos": [],
+      "fotos": [
+        "/uploads/painel/img_3852.jpg",
+        "/uploads/painel/img_3853.jpg"
+      ],
       "esgotada": false
     },
     {
